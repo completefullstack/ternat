@@ -1,0 +1,24 @@
+/*
+* File: team.js
+* Author: Siegenthaler Alexandra 
+* Copyright: 2026, Siegenthaler Alexandra 
+* Group: Szoft II/2/E
+* Date: 2026-03-08
+* Github: Siegenthaler Alexandra
+* Licenc: MIT
+*/
+import { DataTypes } from 'sequelize'
+import sequelize from '../database/database.js'
+
+const Team = sequelize.define('teams', {
+    name: { type: DataTypes.STRING,  allowNull: false  },
+    city: { type: DataTypes.STRING,  allowNull: false  },
+    league: { type: DataTypes.STRING,  allowNull: false  }
+
+
+}, {
+    timestamps: true,
+    freezeTableName: true
+})
+
+export default Team

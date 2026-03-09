@@ -1,7 +1,7 @@
 # Gyors telepítés
 
 ```cmd
-git clone https://github.com/szandi554/ternat
+git clone https://github.com/completefullstack/ternat
 cd ternat
 npm install
 node op conf:generate

@@ -4,7 +4,7 @@
 * Copyright: 2026, Siegenthaler Alexandra 
 * Group: Szoft II/2/E
 * Date: 2026-03-08
-* Github: Siegenthaler Alexandra
+* Github: https://github.com/completefullstack/ternat.git
 * Licenc: MIT
 */
 
